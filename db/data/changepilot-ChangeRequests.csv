@@ -1,0 +1,4 @@
+ID;title;description;status;priority;requestedBy;overallRisk;totalObjects;criticalObjects;totalFindings
+b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e;Procurement Modernization;Analyze and modernize the legacy procurement approval workflow (ZLEGACY_PROCUREMENT package) for S/4HANA Clean Core compliance. Focus on custom approval logic, vendor risk management, and legacy function modules.;NEW;HIGH;consultant;;0;0;0
+c2d3e4f5-a6b7-8c9d-0e1f-2a3b4c5d6e7f;Sales Extension Analysis;Review custom sales order processing objects in ZSALES package for BTP side-by-side extension compatibility.;NEW;MEDIUM;architect;;0;0;0
+d3e4f5a6-b7c8-9d0e-1f2a-3b4c5d6e7f8a;Cross-Module Dependency Review;Identify and assess cross-module dependencies between procurement and sales custom objects. Determine impact of shared vendor risk logic.;NEW;LOW;consultant;;0;0;0

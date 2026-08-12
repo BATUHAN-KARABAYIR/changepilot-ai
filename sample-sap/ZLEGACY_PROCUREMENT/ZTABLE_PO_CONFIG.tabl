@@ -1,0 +1,15 @@
+{
+  "tableName": "ZTABLE_PO_CONFIG",
+  "description": "Purchase Order approval configuration table",
+  "deliveryClass": "C",
+  "tableCategory": "TRANSPARENT",
+  "fields": [
+    { "name": "MANDT",             "type": "CLNT", "length": 3,    "key": true,  "description": "Client" },
+    { "name": "CONFIG_ID",         "type": "CHAR", "length": 20,   "key": true,  "description": "Configuration ID" },
+    { "name": "AUTO_APPROVE_LIMIT","type": "CURR", "length": 15,   "key": false, "description": "Auto Approval Limit" },
+    { "name": "APPROVAL_LEVELS",   "type": "INT4", "length": 10,   "key": false, "description": "Number of Approval Levels" },
+    { "name": "REQUIRE_VENDOR_CHECK","type": "CHAR","length": 1,   "key": false, "description": "Require Vendor Check (X=Yes)" },
+    { "name": "REQUIRE_PRICE_CHECK","type": "CHAR", "length": 1,   "key": false, "description": "Require Price Check (X=Yes)" },
+    { "name": "CURRENCY",          "type": "CUKY", "length": 5,    "key": false, "description": "Currency Key" }
+  ]
+}

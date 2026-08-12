@@ -1,0 +1,62 @@
+{
+  "name": "changepilot-ai",
+  "version": "1.0.0",
+  "description": "SAP ChangePilot AI — Multi-Agent SAP Transformation & Clean Core Assistant",
+  "type": "module",
+  "dependencies": {
+    "@sap/cds": "^10",
+    "uuid": "^11"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3",
+    "@sap/eslint-plugin-cds": "^4",
+    "eslint": "^10",
+    "vitest": "^3"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "impl": "@cap-js/sqlite",
+        "credentials": {
+          "url": "changepilot.db"
+        }
+      },
+      "messaging": {
+        "kind": "local-messaging"
+      },
+      "auth": {
+        "kind": "mocked",
+        "users": {
+          "consultant": {
+            "password": "consultant",
+            "roles": ["SAP_CONSULTANT", "CHANGE_REQUESTER"]
+          },
+          "architect": {
+            "password": "architect",
+            "roles": ["SAP_ARCHITECT", "CHANGE_REQUESTER", "APPROVER"]
+          },
+          "manager": {
+            "password": "manager",
+            "roles": ["CHANGE_MANAGER", "APPROVER"]
+          },
+          "admin": {
+            "password": "admin",
+            "roles": ["ADMIN", "SAP_CONSULTANT", "SAP_ARCHITECT", "CHANGE_MANAGER", "APPROVER", "CHANGE_REQUESTER"]
+          }
+        }
+      }
+    },
+    "odata": {
+      "version": "v4"
+    }
+  }
+}

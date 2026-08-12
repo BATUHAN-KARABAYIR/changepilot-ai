@@ -1,0 +1,15 @@
+{
+  "tableName": "ZTABLE_CUST_SCORE",
+  "description": "Customer credit scoring and risk assessment table",
+  "deliveryClass": "A",
+  "tableCategory": "TRANSPARENT",
+  "fields": [
+    { "name": "MANDT",        "type": "CLNT", "length": 3,   "key": true,  "description": "Client" },
+    { "name": "CUSTOMER_ID",  "type": "CHAR", "length": 10,  "key": true,  "description": "Customer Number" },
+    { "name": "CUSTOMER_NAME","type": "CHAR", "length": 100, "key": false, "description": "Customer Name" },
+    { "name": "CREDIT_SCORE", "type": "INT4", "length": 10,  "key": false, "description": "Credit Score (0-100)" },
+    { "name": "CREDIT_LIMIT", "type": "CURR", "length": 15,  "key": false, "description": "Credit Limit" },
+    { "name": "RISK_STATUS",  "type": "CHAR", "length": 20,  "key": false, "description": "Risk Status" },
+    { "name": "LAST_REVIEW",  "type": "DATS", "length": 8,   "key": false, "description": "Last Review Date" }
+  ]
+}

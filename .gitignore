@@ -1,0 +1,28 @@
+# ── Build & Dependencies ──
+node_modules/
+gen/
+dist/
+*.db
+
+# ── Environment ──
+.env
+default-env.json
+
+# ── IDE ──
+.vscode/settings.json
+.idea/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── Logs ──
+*.log
+npm-debug.log*
+
+# ── Test coverage ──
+coverage/
+
+# ── MTA build ──
+mta_archives/
+*.mtar

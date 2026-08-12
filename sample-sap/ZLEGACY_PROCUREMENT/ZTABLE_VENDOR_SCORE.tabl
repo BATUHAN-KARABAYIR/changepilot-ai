@@ -1,0 +1,20 @@
+{
+  "tableName": "ZTABLE_VENDOR_SCORE",
+  "description": "Custom table storing vendor risk scores and assessment data",
+  "deliveryClass": "A",
+  "tableCategory": "TRANSPARENT",
+  "fields": [
+    { "name": "MANDT",         "type": "CLNT",    "length": 3,   "key": true,  "description": "Client" },
+    { "name": "VENDOR_ID",     "type": "CHAR",    "length": 10,  "key": true,  "description": "Vendor Number" },
+    { "name": "VENDOR_NAME",   "type": "CHAR",    "length": 100, "key": false, "description": "Vendor Name" },
+    { "name": "OVERALL_SCORE", "type": "INT4",    "length": 10,  "key": false, "description": "Overall Risk Score (0-100)" },
+    { "name": "RISK_CATEGORY", "type": "CHAR",    "length": 20,  "key": false, "description": "Risk Category" },
+    { "name": "TOTAL_VOLUME",  "type": "CURR",    "length": 15,  "key": false, "description": "Total Purchase Volume" },
+    { "name": "CURRENCY",      "type": "CUKY",    "length": 5,   "key": false, "description": "Currency Key" },
+    { "name": "LAST_AUDIT",    "type": "DATS",    "length": 8,   "key": false, "description": "Last Audit Date" },
+    { "name": "COUNTRY",       "type": "CHAR",    "length": 3,   "key": false, "description": "Country Key" }
+  ],
+  "indexes": [
+    { "name": "ZVSCORE_IDX01", "fields": ["RISK_CATEGORY"], "unique": false }
+  ]
+}

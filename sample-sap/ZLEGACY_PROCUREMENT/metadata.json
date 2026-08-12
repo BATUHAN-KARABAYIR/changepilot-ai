@@ -1,0 +1,87 @@
+{
+  "package": "ZLEGACY_PROCUREMENT",
+  "description": "Legacy custom procurement module with approval workflows, vendor management, and price checking capabilities. Developed circa 2015 on ECC 6.0, not yet migrated to S/4HANA.",
+  "sapModule": "MM",
+  "createdBy": "DEVELOPER_01",
+  "createdDate": "2015-03-12",
+  "lastModified": "2023-11-08",
+  "transportRequest": "DEVK900123",
+  "objects": [
+    {
+      "name": "ZCL_PO_APPROVAL",
+      "type": "ABAP_CLASS",
+      "description": "Purchase Order Approval Logic",
+      "critical": true
+    },
+    {
+      "name": "ZCL_VENDOR_CHECK",
+      "type": "ABAP_CLASS",
+      "description": "Vendor Validation and Risk Check",
+      "critical": true
+    },
+    {
+      "name": "ZCL_PRICE_CHECK",
+      "type": "ABAP_CLASS",
+      "description": "Price Comparison Engine",
+      "critical": false
+    },
+    {
+      "name": "ZFM_LEGACY_APPROVAL",
+      "type": "FUNCTION_MODULE",
+      "description": "Legacy RFC-enabled Approval Function",
+      "critical": true
+    },
+    {
+      "name": "ZI_VENDOR_RISK",
+      "type": "CDS_VIEW",
+      "description": "Vendor Risk Score Interface View",
+      "critical": false
+    },
+    {
+      "name": "ZI_PURCHASE_ORDER",
+      "type": "CDS_VIEW",
+      "description": "Purchase Order Consumption View",
+      "critical": false
+    },
+    {
+      "name": "ZC_PROCUREMENT_ANALYTICS",
+      "type": "CDS_VIEW",
+      "description": "Procurement Analytics Composite View",
+      "critical": false
+    },
+    {
+      "name": "ZTABLE_VENDOR_SCORE",
+      "type": "TABLE",
+      "description": "Vendor Risk Scoring Table",
+      "critical": false
+    },
+    {
+      "name": "ZTABLE_PO_CONFIG",
+      "type": "TABLE",
+      "description": "PO Approval Configuration Table",
+      "critical": false
+    },
+    {
+      "name": "ZIF_VENDOR_RISK",
+      "type": "ABAP_INTERFACE",
+      "description": "Vendor Risk Assessment Interface",
+      "critical": false
+    },
+    {
+      "name": "ZCL_PO_WORKFLOW",
+      "type": "WORKFLOW",
+      "description": "Purchase Order Approval Workflow",
+      "critical": true
+    }
+  ],
+  "statistics": {
+    "totalObjects": 11,
+    "classes": 3,
+    "interfaces": 1,
+    "functionModules": 1,
+    "cdsViews": 3,
+    "tables": 2,
+    "workflows": 1,
+    "totalLinesOfCode": 1850
+  }
+}

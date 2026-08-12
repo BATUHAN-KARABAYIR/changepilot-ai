@@ -1,0 +1,49 @@
+{
+  "package": "ZSALES",
+  "description": "Custom sales order processing and customer management. Contains cross-module dependencies to procurement via shared vendor data.",
+  "sapModule": "SD",
+  "createdBy": "DEVELOPER_02",
+  "createdDate": "2016-07-20",
+  "lastModified": "2024-02-15",
+  "transportRequest": "DEVK900456",
+  "objects": [
+    {
+      "name": "ZCL_SALES_ORDER",
+      "type": "ABAP_CLASS",
+      "description": "Sales Order Processing",
+      "critical": false
+    },
+    {
+      "name": "ZCL_CUSTOMER_CHECK",
+      "type": "ABAP_CLASS",
+      "description": "Customer Credit and Compliance Check",
+      "critical": true
+    },
+    {
+      "name": "ZI_SALES_ANALYTICS",
+      "type": "CDS_VIEW",
+      "description": "Sales Analytics Interface View",
+      "critical": false
+    },
+    {
+      "name": "ZTABLE_CUST_SCORE",
+      "type": "TABLE",
+      "description": "Customer Credit Score Table",
+      "critical": false
+    },
+    {
+      "name": "ZFM_CREDIT_CHECK",
+      "type": "FUNCTION_MODULE",
+      "description": "Legacy Credit Check Function",
+      "critical": false
+    }
+  ],
+  "statistics": {
+    "totalObjects": 5,
+    "classes": 2,
+    "functionModules": 1,
+    "cdsViews": 1,
+    "tables": 1,
+    "totalLinesOfCode": 680
+  }
+}
