@@ -46,6 +46,7 @@ entity ChangeRequests : cuid, managed {
   priority        : Priority      default 'MEDIUM';
   requestedBy     : String(100);
   overallRisk     : RiskLevel;
+  packagePath     : String(500);
 
   /** Total counts — denormalized for dashboard performance */
   totalObjects    : Integer       default 0;
